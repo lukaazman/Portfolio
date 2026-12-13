@@ -1,4 +1,3 @@
 User-agent: *
-Allow: /
-
-Sitemap: https://lukaazman.dev/sitemap.xml
+Disallow: /resume-en.pdf
+Disallow: /resume-sl.pdf

@@ -217,10 +217,6 @@ try { stored = localStorage.getItem('language'); } catch (error) { /* ignore */ 
 const requested = new URLSearchParams(location.search).get('lang') || stored;
 if (requested === 'sl') setLanguage('sl');
 
-// ?lang=sl is the address search engines get for the Slovenian version.
-const canonical = document.querySelector('link[rel="canonical"]');
-if (canonical && new URLSearchParams(location.search).get('lang') === 'sl') canonical.href += '?lang=sl';
-
 document.querySelectorAll('[data-lang-toggle]').forEach((button) => {
     button.addEventListener('click', () => setLanguage(language === 'sl' ? 'en' : 'sl', true));
 });
